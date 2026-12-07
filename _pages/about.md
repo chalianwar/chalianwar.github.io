@@ -59,7 +59,7 @@ My work has received five Best Paper awards, multiple awards from IBM, the [Sams
 ## Recent News
 <div class="news-scroll" tabindex="0" role="region" aria-label="Recent news">
 <ul>
-<li>🏆 Excited to receive an NSF OAC CyberTraining award as Lead PI for "Accelerating Multi-messenger Astrophysics with Machine Learning" (w/ Michael W. Coughlin (UMN), Patrick Brady (UW&ndash;Milwaukee), Erotokritos Katsavounidis (MIT), and Philip C. Harris (MIT)). Thanks to NSF for supporting our research!</li>
+<li>🏆 Excited to receive an NSF OAC CyberTraining award as Lead PI for "Accelerating Multi-messenger Astrophysics with Machine Learning" (w/ Michael W. Coughlin (UMN), Patrick Brady (UW&ndash;Milwaukee), Erotokritos Katsavounidis (MIT), and Philip C. Harris (MIT)). This pilot will train researchers and students to apply machine learning to multi-messenger astrophysics. Thanks to NSF for supporting this effort!</li>
 <li>🌟 Congratulations to Dr. <a href="https://wang8740.github.io/">Xinran Wang</a> on being selected for Rising Stars in EECS 2026, a highly competitive workshop for women in electrical engineering and computer science!</li>
 <li>🏆 Received a 2027 UMN CSE Data Science Initiative (DSI) seed grant for "Trustworthy AI Agents for Multi-Messenger Astronomy" (w/ Michael W. Coughlin (Physics) and Jie Ding (Statistics)). Thanks to UMN DSI for supporting our research!</li>
 <li>Received an NSF ACCESS Discover allocation (2,000 GPU hours) for our project on safe and faithful RL post-training for language models. Thanks to NSF ACCESS!</li>
