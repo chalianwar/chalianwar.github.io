@@ -47,8 +47,8 @@ My work has received five Best Paper awards, multiple awards from IBM, the [Sams
 <ul>
 <li><strong>ICLR'27</strong> &mdash; Learning to Predict Distributions over Weight Updates for Test-Time Adaptation.</li>
 <li><strong>ICLR'27</strong> &mdash; ChartRevise: A Dataset and Evaluation Protocol for Exact Chart Editing via Code.</li>
-<li><strong>ICLR'26</strong> &mdash; Retrieval-of-Thought: Efficient Reasoning via Reusing Thoughts.</li>
 <li><strong>MLSys'26</strong> &mdash; ProToken: Token-Level Attribution for Federated Large Language Models.</li>
+<li><strong>ICLR'26</strong> &mdash; Retrieval-of-Thought: Efficient Reasoning via Reusing Thoughts.</li>
 <li><strong>NeurIPS'25</strong> <em>(Spotlight)</em> &mdash; Quantile-Guided Alignment for Risk-Calibrated Language Models.</li>
 <li><strong>ICLR'25</strong> <em>(Oral)</em> &mdash; MAP: Multi-Human-Value Alignment Palette.</li>
 <li><strong>ICSE'25</strong> &mdash; TraceFL: Interpretability-Driven Debugging in Federated Learning.</li>
