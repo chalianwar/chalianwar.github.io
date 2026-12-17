@@ -45,6 +45,8 @@ My work has received five Best Paper awards, multiple awards from IBM, the [Sams
 
 ## Selected Recent Publications
 <ul>
+<li><strong>ICLR'27</strong> &mdash; Learning to Predict Distributions over Weight Updates for Test-Time Adaptation.</li>
+<li><strong>ICLR'27</strong> &mdash; ChartRevise: A Dataset and Evaluation Protocol for Exact Chart Editing via Code.</li>
 <li><strong>ICLR'26</strong> &mdash; Retrieval-of-Thought: Efficient Reasoning via Reusing Thoughts.</li>
 <li><strong>MLSys'26</strong> &mdash; ProToken: Token-Level Attribution for Federated Large Language Models.</li>
 <li><strong>NeurIPS'25</strong> <em>(Spotlight)</em> &mdash; Quantile-Guided Alignment for Risk-Calibrated Language Models.</li>
@@ -59,6 +61,7 @@ My work has received five Best Paper awards, multiple awards from IBM, the [Sams
 ## Recent News
 <div class="news-scroll" tabindex="0" role="region" aria-label="Recent news">
 <ul>
+<li>Two papers accepted at ICLR'27 &mdash; Learning to Predict Distributions over Weight Updates for Test-Time Adaptation, and ChartRevise: A Dataset and Evaluation Protocol for Exact Chart Editing via Code. Congratulations to Azal, Jiaxiang, and the teams!</li>
 <li>🏆 Excited to receive an NSF OAC CyberTraining award as Lead PI for "Accelerating Multi-messenger Astrophysics with Machine Learning" (w/ Michael W. Coughlin (UMN), Patrick Brady (UW&ndash;Milwaukee), Erotokritos Katsavounidis (MIT), and Philip C. Harris (MIT)). This pilot will train researchers and students to apply machine learning to multi-messenger astrophysics. Thanks to NSF for supporting this effort!</li>
 <li>🌟 Congratulations to Dr. <a href="https://wang8740.github.io/">Xinran Wang</a> on being selected for Rising Stars in EECS 2026, a highly competitive workshop for women in electrical engineering and computer science!</li>
 <li>🏆 Received a 2027 UMN CSE Data Science Initiative (DSI) seed grant for "Trustworthy AI Agents for Multi-Messenger Astronomy" (w/ Michael W. Coughlin (Physics) and Jie Ding (Statistics)). Thanks to UMN DSI for supporting our research!</li>
